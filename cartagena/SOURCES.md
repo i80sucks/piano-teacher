@@ -6,3 +6,4 @@
 - Bodies made with MakeHuman (CC0).
 - Voices: Kokoro text to speech (Apache 2.0), computer-made.
 - 3D engine: three.js (MIT).
+- The side streets in net.json are derived from town.json (same data, same licence). The fountain square's fountain, benches, lamps, pigeons and signposts are invented.
