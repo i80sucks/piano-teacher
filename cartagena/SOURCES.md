@@ -23,3 +23,5 @@
   - Queso Paipa, aged (about three weeks), from Boyacá, with a protected designation of origin: El Cronista (cronista.com) on queso Paipa.
   - Quesillo, soft and stretchy, from Tolima and Huila, wrapped in plantain leaf: Wikipedia, "Quesillo"; El Rincón Colombiano on quesillo.
   - The tip is voluntary, must be asked about and is at most 10% (Ley 1935 de 2018): Función Pública, https://www.funcionpublica.gov.co
+- Getsemaní (chapter 4 of the trip; ges.bin, ges.json): the course of the streets, their names and the building outlines come from Overture Maps / OpenStreetMap (ODbL 1.0) and are offered under the same licence. House fronts, shops, the simplified church and the square's furniture are invented.
+- Chapter 4 of the trip, "A week in Getsemaní": the apartment, the market stalls, the family home, the salsa school, their signs and every person are invented. The murals (murales.jpg) are own designs, drawn in code. The salsa loop is newly made up and played by the game itself (source app/musica.js, Web Audio).
