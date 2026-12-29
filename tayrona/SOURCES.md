@@ -19,3 +19,20 @@
 - basilisco.webp: Basiliscus basiliscus, by Scott Loarie, 2012-04-02, Tayrona, Colombia, CC0, https://www.inaturalist.org/photos/97822
 
 CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+## Parts 2 and 3
+
+- Coast and trail from Arrecifes to Cabo San Juan: OpenStreetMap contributors and Overture Maps Foundation (ODbL); heights Copernicus GLO-30. The reef, the rock line of La Piscina, the camp and the lookout are drawn by hand.
+- People: MakeHuman (CC0). Voices: Kokoro (Apache 2.0). Texts written with Claude (Duet), 35 lines changed.
+- Photo cangrejo: Madeleine Claire, Tayrona, Colombia, CC BY 4.0, https://www.inaturalist.org/photos/341107767 (cropped)
+- Photo tortuga: Daniel Z, the Caribbean, CC BY 4.0, https://www.inaturalist.org/photos/349322981 (cropped)
+- Photo loro: Eric Crandall, Colombia, CC BY 4.0, https://www.inaturalist.org/photos/260798005 (cropped)
+- Photo angel: Naturalist Tours, Tayrona, Colombia, CC0, https://www.inaturalist.org/photos/91114925 (cropped)
+- Photo raya: Rose Zappa, the Caribbean, CC BY 4.0, https://www.inaturalist.org/photos/5632038 (cropped)
+- Photo pulpo: Roger Rittmaster, the Caribbean, CC BY 4.0, https://www.inaturalist.org/photos/261936025 (cropped)
+- Photo coral: Sara Lovotti, the Caribbean, CC BY 4.0, https://www.inaturalist.org/photos/32380816 (cropped)
+- Photo erizo: TheMongrelKoi, the Caribbean, CC0, https://www.inaturalist.org/photos/71786065 (cropped)
+- Photo cirujano: Stari Plativky, the Caribbean, CC0, https://www.inaturalist.org/photos/247324956 (cropped)
+- Photo sargento: Louis Imbeau, Colombia, CC BY 4.0, https://www.inaturalist.org/photos/254404526 (cropped)
+- Photo ronco: Eric Crandall, Colombia, CC BY 4.0, https://www.inaturalist.org/photos/196155673 (cropped)
+- Photo fragata: Álvaro Rivas Godin, Tayrona, Colombia, CC BY 4.0, https://www.inaturalist.org/photos/174811346 (cropped)
